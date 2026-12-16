@@ -1,10 +1,10 @@
 {
-  "name": "ayush-skills-market",
+  "name": "babinsun-skills-market",
   "owner": { "name": "babinsun-design" },
   "plugins": [
     {
-      "name": "ayush-skills",
-      "source": "./plugins/ayush-skills",
+      "name": "babinsun-skills",
+      "source": "./plugins/babinsun-skills",
       "description": "Video, motion graphics, 3D and geopolitics content skills"
     }
   ]

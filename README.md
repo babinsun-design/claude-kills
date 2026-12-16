@@ -1,8 +1,8 @@
-# Ayush's Claude Skills
+# Babinsun's Claude Skills
 
 Skills for making short videos, motion graphics, 3D animation and geopolitics content with Claude.
 
-This repository is a Claude **plugin marketplace**. You add it once, then install the `ayush-skills` plugin to get all the skills below.
+This repository is a Claude **plugin marketplace**. You add it once, then install the `babinsun-skills` plugin to get all the skills below.
 
 ## What's included
 
@@ -25,7 +25,7 @@ This repository is a Claude **plugin marketplace**. You add it once, then instal
 1. Open **Customize** (on the web: https://claude.ai/customize), then the **Plugins** tab.
 2. Click **Add**, choose **Add marketplace**, then **Add from a repository**.
 3. Enter `babinsun-design/claude-kills`.
-4. In the Plugins tab, open **Discover**, select **ayush-skills** and click **Add**.
+4. In the Plugins tab, open **Discover**, select **babinsun-skills** and click **Add**.
 
 Menu names can change. If yours look different, look for "Add marketplace" on the Plugins page.
 
@@ -37,7 +37,7 @@ Run these commands inside Claude Code:
 
 ```
 /plugin marketplace add babinsun-design/claude-kills
-/plugin install ayush-skills@ayush-skills-market
+/plugin install babinsun-skills@babinsun-skills-market
 ```
 
 ## Use a skill
@@ -67,7 +67,7 @@ Read a skill's `SKILL.md` before using it, and use your own accounts and keys.
 In Claude Code, run:
 
 ```
-/plugin marketplace update ayush-skills-market
+/plugin marketplace update babinsun-skills-market
 ```
 
 On web or desktop, use **Update** on the marketplace if it is shown.
@@ -79,6 +79,6 @@ On web or desktop, open the Plugins tab, find the marketplace, open its menu and
 In Claude Code, run:
 
 ```
-/plugin uninstall ayush-skills@ayush-skills-market
-/plugin marketplace remove ayush-skills-market
+/plugin uninstall babinsun-skills@babinsun-skills-market
+/plugin marketplace remove babinsun-skills-market
 ```
