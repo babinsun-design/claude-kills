@@ -18,6 +18,7 @@ This repository is a Claude **plugin marketplace**. You add it once, then instal
 | `video-style-extractor` | Studies a reference video and records its style for reuse |
 | `blender-3d-polish` | Turns images and clips into textured 3D animation in Blender |
 | `blender-3d-characters` | Creates consistent 3D cartoon characters in Blender |
+| `office-duo-shorts` | Hinglish Shorts with two 2D office friends in a 3D office |
 | `earshot` | Lets Claude check and compare audio |
 
 ## Install in Claude (web or desktop)
